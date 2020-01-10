@@ -1,1 +1,15 @@
-table of contents
+# My info
+
+* Name: Yuhan Hu
+
+* Github Handler: HU-YH
+
+* Link to course repo: https://github.com/bcb420-2020/student_HU-YH
+
+# Journal Entries
+
+1. [Journal 1](https://github.com/bcb420-2020/student_HU-YH/wiki/Week-1-Journal)
+
+# Insights
+
+https://github.com/bcb420-2020/student_HU-YH/wiki/insights
